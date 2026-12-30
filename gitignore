@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables & local secrets
+.env
+.env.local
+luna_settings.json
+
+# Runtime captures & temp audio
+captures/
+screenshots/
+temp_input.wav
+*.wav
+*.mp3
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
